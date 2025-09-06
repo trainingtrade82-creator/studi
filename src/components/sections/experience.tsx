@@ -39,19 +39,16 @@ export default function Experience({ content }: ExperienceProps) {
           </div>
         </div>
         <div className={cn("relative mt-12", isVisible ? "animate-fade-in-up" : "opacity-0")} style={{ animationDelay: '0.2s' }}>
-          <div className="absolute left-1/2 top-0 h-full w-0.5 -translate-x-1/2 bg-border"></div>
+          <div className="absolute left-0 right-0 top-0 mx-auto h-full w-0.5 bg-border md:left-1/2 md:-translate-x-1/2"></div>
           <div className="space-y-8">
             {content.items.map((item, index) => (
               <div key={index} className="relative flex items-center md:w-full">
                 <div className={cn(
-                  "flex w-1/2 items-center",
-                  index % 2 === 0 ? "justify-start" : "justify-end md:ml-[50%] md:pl-8"
+                  "w-full md:w-1/2",
+                  index % 2 === 0 ? "md:pr-8 md:text-right" : "md:pl-8 md:ml-[50%]"
                 )}>
-                  <div className={cn(
-                    "w-full rounded-lg border bg-background p-4 shadow-md transition-transform duration-300 hover:scale-105",
-                     index % 2 === 0 ? "md:mr-8 md:text-right" : "md:text-left"
-                  )}>
-                    <div className="absolute left-1/2 top-1/2 h-4 w-4 -translate-x-1/2 -translate-y-1/2 rounded-full border-4 border-background bg-primary"></div>
+                  <div className="rounded-lg border bg-background p-4 shadow-md transition-transform duration-300 hover:scale-105">
+                    <div className="absolute left-0 right-0 top-1/2 mx-auto h-4 w-4 -translate-y-1/2 rounded-full border-4 border-background bg-primary md:left-1/2 md:-translate-x-1/2"></div>
                     <p className="text-sm text-muted-foreground">{item.year}</p>
                     <h3 className="font-headline text-lg font-bold text-primary">{item.title}</h3>
                     <p className="text-sm">{item.company}</p>
