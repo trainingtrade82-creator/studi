@@ -40,7 +40,7 @@ export default function Hero({ content }: HeroProps) {
           style={{ animationDelay: '0.4s' }}
         >
           <Image
-            src="/images/pratham-hero.jpg"
+            src="https://i.imgur.com/k4QYj39.png"
             alt="A picture of Pratham"
             width={400}
             height={400}

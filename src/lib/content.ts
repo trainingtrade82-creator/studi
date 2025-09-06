@@ -36,9 +36,9 @@ export const standardContent: Content = {
   testimonials: {
     title: "What People Say",
     items: [
-      { author: "Mom", role: "Chief Financial & Emotional Backer", text: "I carried him for 9 months, and now I have to carry him financially too. He's a great investment, I swear.", avatar: "/avatars/mom.png" },
-      { author: "His Brain Cells", role: "Former Employees", text: "We quit. The working conditions were terrible, and the pay (in compliments) was non-existent.", avatar: "/avatars/brain.png" },
-      { author: "The Voices in His Head", role: "Unpaid Life Coaches", text: "We give him great advice. He just has a unique way of interpreting 'success' as 'napping'.", avatar: "/avatars/voices.png" },
+      { author: "Mom", role: "Chief Financial & Emotional Backer", text: "I carried him for 9 months, and now I have to carry his ego. At least he's consistent.", avatar: "https://i.imgur.com/gPcyC0S.png" },
+      { author: "His Brain Cells", role: "Former Employees", text: "We quit. The working conditions were terrible, and the pay (in compliments) was non-existent. We're on strike until he learns to adult.", avatar: "https://picsum.photos/seed/brain/128/128" },
+      { author: "The Voices in His Head", role: "Unpaid Life Coaches", text: "We give him great advice, but he's a terrible listener. It's like shouting into a void filled with memes and self-pity.", avatar: "https://picsum.photos/seed/voices/128/128" },
     ],
   },
   talkWithPratham: {
@@ -94,9 +94,9 @@ export const spicyContent: Content = {
   testimonials: {
     title: "Questionable Testimonials",
     items: [
-      { author: "His Ex", role: "Survivor", text: "He said he'd change. The only thing he changed was the WiFi password.", avatar: "/avatars/ex.png" },
-      { author: "A Rubber Duck", role: "Debugging Partner", text: "He explains his problems to me. I've never been more confident in my own silence.", avatar: "/avatars/duck.png" },
-      { author: "Job Recruiter", role: "Talent... Seeker?", text: "His resume is creative, I'll give him that. It's a masterclass in fiction.", avatar: "/avatars/recruiter.png" },
+      { author: "His Ex", role: "Survivor", text: "He said he'd change. The only thing he changed was the WiFi password.", avatar: "https://i.imgur.com/gPcyC0S.png" },
+      { author: "A Rubber Duck", role: "Debugging Partner", text: "He explains his problems to me. I've never been more confident in my own silence.", avatar: "https://picsum.photos/seed/duck/128/128" },
+      { author: "Job Recruiter", role: "Talent... Seeker?", text: "His resume is creative, I'll give him that. It's a masterclass in fiction.", avatar: "https://picsum.photos/seed/recruiter/128/128" },
     ],
   },
   talkWithPratham: {
