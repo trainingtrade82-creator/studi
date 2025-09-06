@@ -48,6 +48,7 @@ export default function TalkWithPratham({ content }: TalkWithPrathamProps) {
   });
 
   useEffect(() => {
+    // Set initial message on client-side to avoid hydration errors
     setMessages([
       {
         text: content.subtitle,
@@ -111,7 +112,7 @@ export default function TalkWithPratham({ content }: TalkWithPrathamProps) {
                     </div>
                      {msg.sender === 'user' && (
                       <Avatar>
-                        <AvatarImage data-ai-hint="person" src="/pratham2.png" />
+                        <AvatarImage data-ai-hint="person" src="/pratham3.png" />
                         <AvatarFallback>U</AvatarFallback>
                       </Avatar>
                     )}
