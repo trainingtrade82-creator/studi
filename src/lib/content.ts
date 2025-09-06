@@ -31,7 +31,6 @@ export const standardContent: Content = {
     items: [
       { year: "2015–2018", title: "Professional Daydreamer", company: "School of Hard Knocks" },
       { year: "2019–2021", title: "Intern at Overthinking University", company: "Anxiety & Co." },
-      { year: "2022–Present", title: "Chief Excuse Officer", company: "My Brain LLC" },
       { year: "2023-Present", title: "CEO", company: "Tail ChatAI Business" },
     ],
   },
@@ -90,7 +89,6 @@ export const spicyContent: Content = {
     items: [
       { year: "2015-2018", title: "Senior Excuse Maker", company: "Chaos Corp" },
       { year: "2019-2021", title: "Chief of Procrastination", company: "Tomorrow Never Dies LLC" },
-      { year: "2022-Present", title: "Professional Meme Curator", company: "The Scroll Hole" },
       { year: "2023-Present", title: "Head of Viral Ideas", company: "ChatAI Cat Videos" },
     ],
   },
