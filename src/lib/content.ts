@@ -13,9 +13,9 @@ export const standardContent: Content = {
   },
   skills: [
     { name: "Procrastination", value: 200, fill: "hsl(var(--chart-1))" },
-    { name: "Overthinking", value: 150, fill: "hsl(var(--chart-2))" },
+    { name: "Passing Exams", value: 150, fill: "hsl(var(--chart-2))" },
     { name: "Remembering Deadlines", value: 0, fill: "hsl(var(--chart-3))" },
-    { name: "Searching 'life hacks' at 2am", value: 120, fill: "hsl(var(--chart-4))" },
+    { name: "Searching 'exam hacks'", value: 120, fill: "hsl(var(--chart-4))" },
   ],
   achievements: {
     title: "Achievements",
@@ -36,7 +36,7 @@ export const standardContent: Content = {
   testimonials: {
     title: "What People Say",
     items: [
-      { author: "Mom", role: "Chief Financial & Emotional Backer", text: "I carried him for 9 months, and now I have to carry his ego. At least he's consistent.", avatar: "https://i.imgur.com/gPcyC0S.png" },
+      { author: "Mom", role: "Chief Financial & Emotional Backer", text: "I carried him for 9 months, and now I have to carry his ego. At least he's consistent.", avatar: "/images/testimonial-1.jpg" },
       { author: "His Brain Cells", role: "Former Employees", text: "We quit. The working conditions were terrible, and the pay (in compliments) was non-existent. We're on strike until he learns to adult.", avatar: "https://picsum.photos/seed/brain/128/128" },
       { author: "The Voices in His Head", role: "Unpaid Life Coaches", text: "We give him great advice, but he's a terrible listener. It's like shouting into a void filled with memes and self-pity.", avatar: "https://picsum.photos/seed/voices/128/128" },
     ],
@@ -94,7 +94,7 @@ export const spicyContent: Content = {
   testimonials: {
     title: "Questionable Testimonials",
     items: [
-      { author: "His Ex", role: "Survivor", text: "He said he'd change. The only thing he changed was the WiFi password.", avatar: "https://i.imgur.com/gPcyC0S.png" },
+      { author: "His Ex", role: "Survivor", text: "He said he'd change. The only thing he changed was the WiFi password.", avatar: "/images/testimonial-1.jpg" },
       { author: "A Rubber Duck", role: "Debugging Partner", text: "He explains his problems to me. I've never been more confident in my own silence.", avatar: "https://picsum.photos/seed/duck/128/128" },
       { author: "Job Recruiter", role: "Talent... Seeker?", text: "His resume is creative, I'll give him that. It's a masterclass in fiction.", avatar: "https://picsum.photos/seed/recruiter/128/128" },
     ],
