@@ -22,7 +22,7 @@ export default function Hero({ content }: HeroProps) {
         src="/pratham-hero.jpg.png"
         alt="A picture of Pratham"
         fill
-        className="object-cover"
+        className="object-cover object-top"
         data-ai-hint="person"
         priority
       />
