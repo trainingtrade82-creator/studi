@@ -43,7 +43,7 @@ export default function Testimonials({ content }: TestimonialsProps) {
                   <p className="text-lg italic text-foreground">&ldquo;{item.text}&rdquo;</p>
                   <div className="mt-6 flex items-center gap-4">
                     <Avatar>
-                      <AvatarImage data-ai-hint="person" src={`https://picsum.photos/seed/${item.author}/40/40`} alt={item.author} />
+                      <AvatarImage data-ai-hint="person" src={item.avatar} alt={item.author} />
                       <AvatarFallback>{item.author.charAt(0)}</AvatarFallback>
                     </Avatar>
                     <div>
