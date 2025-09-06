@@ -1,3 +1,4 @@
+
 export type Content = {
   hero: {
     title: string;
@@ -9,6 +10,11 @@ export type Content = {
     p2: string;
     p3: string;
   };
+  skills: {
+    name: string;
+    value: number;
+    fill: string;
+  }[];
   achievements: {
     title: string;
     items: string[];
