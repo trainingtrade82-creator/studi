@@ -1,3 +1,39 @@
+"use client";
+
+import { useState } from "react";
+import { standardContent, spicyContent, type Content } from "@/lib/content";
+
+import Header from "@/components/header";
+import Hero from "@/components/sections/hero";
+import About from "@/components/sections/about";
+import Achievements from "@/components/sections/achievements";
+import Experience from "@/components/sections/experience";
+import Testimonials from "@/components/sections/testimonials";
+import RoastGenerator from "@/components/sections/roast-generator";
+import Contact from "@/components/sections/contact";
+import Footer from "@/components/footer";
+
 export default function Home() {
-  return <></>;
+  const [isSpicy, setIsSpicy] = useState(false);
+  const content: Content = isSpicy ? spicyContent : standardContent;
+
+  const handleToggleSpicy = (checked: boolean) => {
+    setIsSpicy(checked);
+  };
+
+  return (
+    <div className="flex min-h-screen flex-col">
+      <Header isSpicy={isSpicy} onToggle={handleToggleSpicy} />
+      <main className="flex-1">
+        <Hero content={content.hero} />
+        <About content={content.about} skills={content.skills} />
+        <Achievements content={content.achievements} />
+        <Experience content={content.experience} />
+        <Testimonials content={content.testimonials} />
+        <RoastGenerator content={content.roastGenerator} />
+        <Contact content={content.contact} />
+      </main>
+      <Footer />
+    </div>
+  );
 }
