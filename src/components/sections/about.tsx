@@ -23,26 +23,10 @@ export default function About({ aboutContent, skillsContent }: AboutProps) {
 
   return (
     <section ref={ref} id="about" className="w-full bg-card py-12 md:py-24 lg:py-32">
-      <div className="container mx-auto grid items-center gap-12 px-4 md:px-6 lg:grid-cols-2 lg:gap-20">
+      <div className="container mx-auto grid items-center justify-center gap-12 px-4 md:px-6">
         <div
           className={cn(
-            "flex justify-center opacity-0",
-            isVisible ? "animate-fade-in-up" : ""
-          )}
-          style={{ animationDelay: "0.2s" }}
-        >
-          <Image
-            src="/pratham2.png"
-            alt="A picture of Pratham"
-            width={400}
-            height={400}
-            className="rounded-lg shadow-2xl"
-            data-ai-hint="person"
-          />
-        </div>
-        <div
-          className={cn(
-            "flex flex-col space-y-8 opacity-0",
+            "flex flex-col items-center space-y-8 text-center opacity-0",
             isVisible ? "animate-fade-in-up" : ""
           )}
         >
@@ -61,9 +45,33 @@ export default function About({ aboutContent, skillsContent }: AboutProps) {
               {aboutContent.p3}
             </p>
           </div>
-          <div className="w-full">
-            <SkillsChart data={skillsContent} />
-          </div>
+        </div>
+
+        <div
+          className={cn(
+            "flex justify-center opacity-0",
+            isVisible ? "animate-fade-in-up" : ""
+          )}
+          style={{ animationDelay: "0.2s" }}
+        >
+          <Image
+            src="/pratham2.png"
+            alt="A picture of Pratham"
+            width={300}
+            height={300}
+            className="rounded-lg shadow-2xl"
+            data-ai-hint="person"
+          />
+        </div>
+
+        <div
+          className={cn(
+            "w-full opacity-0",
+            isVisible ? "animate-fade-in-up" : ""
+          )}
+          style={{ animationDelay: "0.4s" }}
+        >
+          <SkillsChart data={skillsContent} />
         </div>
       </div>
     </section>

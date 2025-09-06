@@ -14,17 +14,6 @@ interface SkillsChartProps {
 export default function SkillsChart({ data }: SkillsChartProps) {
   const isMobile = useIsMobile();
 
-  const CustomTooltip = ({ active, payload }: any) => {
-    if (active && payload && payload.length) {
-      return (
-        <div className="rounded-lg border bg-background p-2 shadow-sm">
-          <p className="font-bold text-foreground">{`${payload[0].name} : ${payload[0].value}`}</p>
-        </div>
-      );
-    }
-    return null;
-  };
-
   return (
     <ResponsiveContainer width="100%" height={isMobile ? 250 : 300}>
       <PieChart>
@@ -43,7 +32,6 @@ export default function SkillsChart({ data }: SkillsChartProps) {
             <Cell key={`cell-${index}`} fill={entry.fill} />
           ))}
         </Pie>
-        <Tooltip content={<CustomTooltip />} />
         {!isMobile && <Legend wrapperStyle={{ paddingTop: '20px' }} />}
       </PieChart>
     </ResponsiveContainer>
