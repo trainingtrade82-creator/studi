@@ -12,6 +12,8 @@ import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle }
 import { Form, FormControl, FormField, FormItem, FormLabel, FormMessage } from "@/components/ui/form";
 import { Textarea } from "@/components/ui/textarea";
 import { Loader2 } from "lucide-react";
+import { useScrollAnimation } from "@/hooks/use-scroll-animation";
+import { cn } from "@/lib/utils";
 
 const formSchema = z.object({
   skillsAndExperiences: z.string().min(10, "Come on, give me at least 10 characters to work with."),
@@ -29,6 +31,7 @@ interface RoastGeneratorProps {
 export default function RoastGenerator({ content }: RoastGeneratorProps) {
   const [roast, setRoast] = useState<string | null>(null);
   const [isLoading, setIsLoading] = useState(false);
+  const { ref, isVisible } = useScrollAnimation();
 
   const form = useForm<z.infer<typeof formSchema>>({
     resolver: zodResolver(formSchema),
@@ -55,9 +58,9 @@ export default function RoastGenerator({ content }: RoastGeneratorProps) {
   }
 
   return (
-    <section id="roast-me" className="w-full bg-card py-12 md:py-24 lg:py-32">
+    <section ref={ref} id="roast-me" className="w-full bg-card py-12 md:py-24 lg:py-32">
       <div className="container mx-auto max-w-2xl px-4 md:px-6">
-        <div className="flex flex-col items-center justify-center space-y-4 text-center animate-fade-in-up">
+        <div className={cn("flex flex-col items-center justify-center space-y-4 text-center", isVisible ? "animate-fade-in-up" : "opacity-0")}>
           <div className="inline-block rounded-lg bg-muted px-3 py-1 text-sm">AI-Powered</div>
           <h2 className="font-headline text-3xl font-bold tracking-tighter sm:text-5xl">{content.title}</h2>
           <p className="text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed">
@@ -65,7 +68,7 @@ export default function RoastGenerator({ content }: RoastGeneratorProps) {
           </p>
         </div>
 
-        <div className="mt-8 animate-fade-in-up" style={{ animationDelay: '0.2s' }}>
+        <div className={cn("mt-8", isVisible ? "animate-fade-in-up" : "opacity-0")} style={{ animationDelay: '0.2s' }}>
           <Form {...form}>
             <form onSubmit={form.handleSubmit(onSubmit)} className="space-y-4">
               <FormField
@@ -100,7 +103,7 @@ export default function RoastGenerator({ content }: RoastGeneratorProps) {
         </div>
 
         {(isLoading || roast) && (
-          <div className="mt-8 animate-fade-in-up" style={{ animationDelay: '0.4s' }}>
+          <div className={cn("mt-8", isVisible ? "animate-fade-in-up" : "opacity-0")} style={{ animationDelay: '0.4s' }}>
             <Card>
               <CardHeader>
                 <CardTitle>The Verdict</CardTitle>

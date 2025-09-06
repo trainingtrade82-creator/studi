@@ -1,5 +1,9 @@
+"use client";
+
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { CheckCircle } from "@/components/icons";
+import { useScrollAnimation } from "@/hooks/use-scroll-animation";
+import { cn } from "@/lib/utils";
 
 interface AchievementsProps {
   content: {
@@ -9,10 +13,12 @@ interface AchievementsProps {
 }
 
 export default function Achievements({ content }: AchievementsProps) {
+  const { ref, isVisible } = useScrollAnimation();
+
   return (
-    <section id="achievements" className="w-full py-12 md:py-24 lg:py-32">
+    <section ref={ref} id="achievements" className="w-full py-12 md:py-24 lg:py-32">
       <div className="container mx-auto px-4 md:px-6">
-        <div className="flex flex-col items-center justify-center space-y-4 text-center animate-fade-in-up">
+        <div className={cn("flex flex-col items-center justify-center space-y-4 text-center", isVisible ? "animate-fade-in-up" : "opacity-0")}>
           <div className="inline-block rounded-lg bg-muted px-3 py-1 text-sm">{content.title}</div>
           <h2 className="font-headline text-3xl font-bold tracking-tighter sm:text-5xl">My Glorious Wins</h2>
           <p className="max-w-[900px] text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed">
@@ -21,7 +27,11 @@ export default function Achievements({ content }: AchievementsProps) {
         </div>
         <div className="mx-auto mt-12 grid gap-8 sm:grid-cols-1 md:grid-cols-2 lg:grid-cols-3">
           {content.items.map((item, index) => (
-            <div key={index} className="animate-fade-in-up" style={{ animationDelay: `${0.2 * (index + 1)}s` }}>
+            <div
+              key={index}
+              className={cn("opacity-0", isVisible ? "animate-fade-in-up" : "")}
+              style={{ animationDelay: `${0.2 * (index + 1)}s` }}
+            >
               <Card className="h-full transform transition-transform duration-300 hover:scale-105 hover:shadow-2xl hover:shadow-primary/20">
                 <CardHeader>
                   <CardTitle className="flex items-start gap-3">

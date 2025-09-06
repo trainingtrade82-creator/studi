@@ -8,6 +8,8 @@ import { Button } from "@/components/ui/button";
 import { Form, FormControl, FormField, FormItem, FormLabel } from "@/components/ui/form";
 import { RadioGroup, RadioGroupItem } from "@/components/ui/radio-group";
 import { useToast } from "@/hooks/use-toast";
+import { useScrollAnimation } from "@/hooks/use-scroll-animation";
+import { cn } from "@/lib/utils";
 
 const FormSchema = z.object({
   type: z.enum(["leaks", "hire", "single", "help", "collab", "bug"], {
@@ -26,6 +28,7 @@ interface ContactProps {
 
 export default function Contact({ content }: ContactProps) {
   const { toast } = useToast();
+  const { ref, isVisible } = useScrollAnimation();
 
   const form = useForm<z.infer<typeof FormSchema>>({
     resolver: zodResolver(FormSchema),
@@ -40,13 +43,13 @@ export default function Contact({ content }: ContactProps) {
   }
 
   return (
-    <section id="contact" className="w-full py-12 md:py-24 lg:py-32">
+    <section ref={ref} id="contact" className="w-full py-12 md:py-24 lg:py-32">
       <div className="container mx-auto max-w-md px-4 md:px-6">
-        <div className="flex flex-col items-center justify-center space-y-4 text-center animate-fade-in-up">
+        <div className={cn("flex flex-col items-center justify-center space-y-4 text-center", isVisible ? "animate-fade-in-up" : "opacity-0")}>
           <div className="inline-block rounded-lg bg-muted px-3 py-1 text-sm">{content.title}</div>
           <h2 className="font-headline text-3xl font-bold tracking-tighter sm:text-5xl">{content.caption}</h2>
         </div>
-        <div className="mt-8 animate-fade-in-up" style={{ animationDelay: '0.2s' }}>
+        <div className={cn("mt-8", isVisible ? "animate-fade-in-up" : "opacity-0")} style={{ animationDelay: '0.2s' }}>
           <Form {...form}>
             <form onSubmit={form.handleSubmit(onSubmit)} className="w-full space-y-6">
               <FormField
