@@ -4,7 +4,7 @@ export const standardContent: Content = {
   hero: {
     title: "Future Billionaire (Still Asking for Pocket Money)",
     subtitle: "Full-time Student, Part-time Disappointment",
-    button: "Hire Me (I'll fail for you too)",
+    button: "I can do anything",
   },
   about: {
     p1: "Currently studying how to avoid responsibilities.",
