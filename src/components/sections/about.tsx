@@ -30,20 +30,16 @@ export default function About({ aboutContent, skillsContent }: AboutProps) {
             isVisible ? "animate-fade-in-up" : ""
           )}
         >
-          <div className="space-y-2">
+          <div className="space-y-4">
             <div className="inline-block rounded-lg bg-muted px-3 py-1 text-sm">About Me</div>
             <h2 className="mt-2 font-headline text-3xl font-bold tracking-tighter sm:text-4xl">
               A Master of None
             </h2>
-            <p className="text-muted-foreground md:text-lg/relaxed">
-              {aboutContent.p1}
-            </p>
-            <p className="text-muted-foreground md:text-lg/relaxed">
-              {aboutContent.p2}
-            </p>
-            <p className="text-muted-foreground md:text-lg/relaxed">
-              {aboutContent.p3}
-            </p>
+            <ul className="list-disc list-inside space-y-2 text-muted-foreground md:text-lg/relaxed text-left max-w-2xl mx-auto">
+              <li>{aboutContent.p1}</li>
+              <li>{aboutContent.p2}</li>
+              <li>{aboutContent.p3}</li>
+            </ul>
           </div>
         </div>
 
