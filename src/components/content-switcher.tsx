@@ -20,9 +20,6 @@ export default function ContentSwitcher({ isSpicy, onToggle }: ContentSwitcherPr
         onCheckedChange={onToggle}
         aria-label="Toggle spicy content"
       />
-      <Label htmlFor="spicy-mode" className="flex items-center gap-1 text-sm font-semibold text-primary">
-        Spicy
-      </Label>
     </div>
   );
 }
