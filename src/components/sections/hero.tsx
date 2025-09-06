@@ -19,7 +19,7 @@ export default function Hero({ content }: HeroProps) {
   return (
     <section ref={ref} className="relative w-full">
       <Image
-        src="/images/pratham-hero.jpg"
+        src="/images/pratham-hero.jpg.png"
         alt="A picture of Pratham"
         fill
         className="object-cover"
