@@ -53,7 +53,7 @@ export default function About({ aboutContent, skillsContent }: AboutProps) {
           style={{ animationDelay: "0.2s" }}
         >
           <Image
-            src="/pratham2.png"
+            src="https://images.unsplash.com/photo-1640951613773-54706e06851d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHx1c2VyfGVufDB8fHx8MTc1NzE2NTc0OHww&ixlib=rb-4.1.0&q=80&w=1080"
             alt="A picture of Pratham"
             width={300}
             height={300}
