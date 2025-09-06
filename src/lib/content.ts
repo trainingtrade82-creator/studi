@@ -3,42 +3,42 @@ import type { Content } from './types';
 export const standardContent: Content = {
   hero: {
     title: "Future Billionaire (Still Asking for Pocket Money)",
-    subtitle: "Full-time Student, Part-time Disappointment",
+    subtitle: "Full-time Dreamer, Part-time Disappointment",
     button: "I can do anything",
   },
   about: {
     p1: "Currently studying how to avoid responsibilities.",
-    p2: "Single since birth, loyal only to assignments.",
-    p3: "Special talent: turning 5-minute homework into 5-day stress.",
+    p2: "Single since birth, loyal only to my own questionable logic.",
+    p3: "Special talent: turning 5-minute tasks into 5-day stress-fests.",
   },
   skills: [
     { name: "Procrastination", value: 200, fill: "hsl(var(--chart-1))" },
-    { name: "Passing Exams", value: 50, fill: "hsl(var(--chart-2))" },
+    { name: "Overthinking", value: 150, fill: "hsl(var(--chart-2))" },
     { name: "Remembering Deadlines", value: 0, fill: "hsl(var(--chart-3))" },
     { name: "Searching 'life hacks' at 2am", value: 120, fill: "hsl(var(--chart-4))" },
   ],
   achievements: {
     title: "Achievements",
     items: [
-      "Completed 4 assignments the night before submission.",
-      "Watched 10 lectures in 2x speed, understood nothing.",
+      "Survived another week without a real job.",
+      "Can calculate exactly how much sleep I can miss.",
       "Still single despite free WiFi and unlimited memes.",
     ],
   },
   experience: {
     title: "Experience",
     items: [
-      { year: "2015–2018", title: "Professional Last-Bencher", company: "School of Hard Knocks" },
+      { year: "2015–2018", title: "Professional Daydreamer", company: "School of Hard Knocks" },
       { year: "2019–2021", title: "Intern at Overthinking University", company: "Anxiety & Co." },
-      { year: "2022–Present", title: "Chief Excuse Officer", company: "Top Secret Agency" },
+      { year: "2022–Present", title: "Chief Excuse Officer", company: "My Brain LLC" },
     ],
   },
   testimonials: {
     title: "Testimonials",
     items: [
-      { author: "Mom", role: "Chief Financial Officer", text: "Still waiting for him to graduate AND get a girlfriend.", avatar: "/avatars/mom.png" },
-      { author: "Teacher", role: "Head of Patience Dept.", text: "If excuses were marks, he'd be a topper.", avatar: "/avatars/teacher.png" },
-      { author: "Best Friend", role: "Partner in Crime", text: "The king of 'Bro, lend me some money.'", avatar: "/avatars/friend.png" },
+      { author: "Childhood Friend", role: "Official Hype Man", text: "He's the sweetest... probably because he's 90% sugar from all the candy he eats instead of real food.", avatar: "/avatars/mom.png" },
+      { author: "Grandma", role: "No. 1 Fan", text: "Such a handsome and kind boy. He always remembers to call... when he needs something.", avatar: "/avatars/teacher.png" },
+      { author: "The Barista", role: "Caffeine Supplier", text: "He has so much potential! And he orders the most complicated drinks, so he's definitely... creative.", avatar: "/avatars/friend.png" },
     ],
   },
   roastGenerator: {
@@ -49,7 +49,7 @@ export const standardContent: Content = {
   },
   contact: {
     title: "Contact Me",
-    caption: "For academic collaborations, please don’t.",
+    caption: "For collaborations, please don’t.",
     options: [
       { id: "leaks", label: "Send me gossip." },
       { id: "hire", label: "Hire me for group projects (I'll do nothing)." },
@@ -95,9 +95,9 @@ export const spicyContent: Content = {
   testimonials: {
     title: "Questionable Testimonials",
     items: [
-      { author: "Ex-Group Partner", role: "Survivor", text: "He said he'd do his part. He did... by leaving the group chat.", avatar: "/avatars/ex.png" },
-      { author: "My Pet Rock", role: "Silent Confidante", text: "...", avatar: "/avatars/duck.png" },
-      { author: "Recruiter", role: "Dream Crusher", text: "He listed 'breathing' as a skill. It wasn't even consistent.", avatar: "/avatars/recruiter.png" },
+      { author: "My Therapist", role: "Professional Listener", text: "He's a textbook case of 'he's got a great personality.' We're making... progress.", avatar: "/avatars/ex.png" },
+      { author: "His Dating Profile", role: "Professional Liar", text: "'6ft tall and loves long walks on the beach.' He's 5'8\" and the only walking he does is to the fridge.", avatar: "/avatars/duck.png" },
+      { author: "His Self-Control", role: "On Vacation", text: "I don't know him. I've never seen that man in my life. Please stop calling me.", avatar: "/avatars/recruiter.png" },
     ],
   },
   roastGenerator: {
