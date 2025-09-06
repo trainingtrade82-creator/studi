@@ -15,7 +15,7 @@ export const standardContent: Content = {
     { name: "Procrastination", value: 200, fill: "hsl(var(--chart-1))" },
     { name: "Passing Exams", value: 50, fill: "hsl(var(--chart-2))" },
     { name: "Remembering Deadlines", value: 0, fill: "hsl(var(--chart-3))" },
-    { name: "Searching 'exam hacks' at 2am", value: 120, fill: "hsl(var(--chart-4))" },
+    { name: "Searching 'life hacks' at 2am", value: 120, fill: "hsl(var(--chart-4))" },
   ],
   achievements: {
     title: "Achievements",
@@ -29,8 +29,8 @@ export const standardContent: Content = {
     title: "Experience",
     items: [
       { year: "2015–2018", title: "Professional Last-Bencher", company: "School of Hard Knocks" },
-      { year: "2019–2021", title: "Intern at Copy-Paste University", company: "Ctrl+C, Ctrl+V Inc." },
-      { year: "2022–Present", title: "Researcher of Exam Leaks", company: "Top Secret Agency" },
+      { year: "2019–2021", title: "Intern at Overthinking University", company: "Anxiety & Co." },
+      { year: "2022–Present", title: "Chief Excuse Officer", company: "Top Secret Agency" },
     ],
   },
   testimonials: {
@@ -38,7 +38,7 @@ export const standardContent: Content = {
     items: [
       { author: "Mom", role: "Chief Financial Officer", text: "Still waiting for him to graduate AND get a girlfriend.", avatar: "/avatars/mom.png" },
       { author: "Teacher", role: "Head of Patience Dept.", text: "If excuses were marks, he'd be a topper.", avatar: "/avatars/teacher.png" },
-      { author: "Best Friend", role: "Partner in Crime", text: "The king of 'Bro, send notes.'", avatar: "/avatars/friend.png" },
+      { author: "Best Friend", role: "Partner in Crime", text: "The king of 'Bro, lend me some money.'", avatar: "/avatars/friend.png" },
     ],
   },
   roastGenerator: {
@@ -51,7 +51,7 @@ export const standardContent: Content = {
     title: "Contact Me",
     caption: "For academic collaborations, please don’t.",
     options: [
-      { id: "leaks", label: "Send me leaked papers." },
+      { id: "leaks", label: "Send me gossip." },
       { id: "hire", label: "Hire me for group projects (I'll do nothing)." },
       { id: "single", label: "Apply here if you're single too." },
     ],
@@ -61,42 +61,42 @@ export const standardContent: Content = {
 
 export const spicyContent: Content = {
   hero: {
-    title: "Spreadsheets in the Streets, Wild Sheets in the... Bed",
-    subtitle: "My love life is like my code: full of bugs and only works when I'm desperate.",
+    title: "Gourmet in the Streets, Instant Noodles in the Sheets",
+    subtitle: "My love life is like my bank account: empty and full of disappointment.",
     button: "Slide Into My DMs",
   },
   about: {
-    p1: "Major in Computer Science, minor in disappointing my parents.",
-    p2: "My commit history is longer than my dating history.",
-    p3: "Looking for a partner who can handle my merge conflicts.",
+    p1: "Major in Napping, minor in disappointing my parents.",
+    p2: "My follower count is longer than my list of accomplishments.",
+    p3: "Looking for a partner who can handle my indecisiveness.",
   },
   skills: [
-    { name: "Debugging My Life", value: 10, fill: "hsl(var(--chart-1))" },
-    { name: "Forgetting to Push", value: 90, fill: "hsl(var(--chart-2))" },
+    { name: "Ignoring Problems", value: 110, fill: "hsl(var(--chart-1))" },
+    { name: "Forgetting to Reply", value: 90, fill: "hsl(var(--chart-2))" },
     { name: "Surviving on 3 Hours of Sleep", value: 150, fill: "hsl(var(--chart-3))" },
-    { name: "Finding 'The One' (Semicolon)", value: 100, fill: "hsl(var(--chart-4))" },
+    { name: "Finding 'The One' (Remote)", value: 100, fill: "hsl(var(--chart-4))" },
   ],
   achievements: {
     title: "Spicy Achievements",
     items: [
-      "Successfully deployed a 'Hello World' app after 3 days.",
-      "Wrote a function that actually worked on the first try. Once.",
-      "My GitHub contribution graph is greener than my diet.",
+      "Successfully assembled IKEA furniture after only 3 mental breakdowns.",
+      "Kept a plant alive for a whole week. Once.",
+      "My social media presence is more curated than my life.",
     ],
   },
   experience: {
     title: "Questionable Experience",
     items: [
-      { year: "2015-2018", title: "Senior Bug Creator", company: "Chaos Corp" },
+      { year: "2015-2018", title: "Senior Excuse Maker", company: "Chaos Corp" },
       { year: "2019-2021", title: "Chief of Procrastination", company: "Tomorrow Never Dies LLC" },
-      { year: "2022-Present", title: "Professional Stack Overflow Explorer", company: "The Copy Shop" },
+      { year: "2022-Present", title: "Professional Meme Curator", company: "The Scroll Hole" },
     ],
   },
   testimonials: {
     title: "Questionable Testimonials",
     items: [
-      { author: "Ex-Project Partner", role: "Survivor", text: "He said he'd handle the backend. He did... by disappearing.", avatar: "/avatars/ex.png" },
-      { author: "My Rubber Duck", role: "Silent Confidante", text: "...", avatar: "/avatars/duck.png" },
+      { author: "Ex-Group Partner", role: "Survivor", text: "He said he'd do his part. He did... by leaving the group chat.", avatar: "/avatars/ex.png" },
+      { author: "My Pet Rock", role: "Silent Confidante", text: "...", avatar: "/avatars/duck.png" },
       { author: "Recruiter", role: "Dream Crusher", text: "He listed 'breathing' as a skill. It wasn't even consistent.", avatar: "/avatars/recruiter.png" },
     ],
   },
