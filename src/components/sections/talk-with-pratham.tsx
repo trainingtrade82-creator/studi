@@ -1,3 +1,4 @@
+
 "use client";
 
 import { useState, useRef, useEffect } from "react";
@@ -5,6 +6,7 @@ import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { z } from "zod";
 import { Loader2, Send } from "lucide-react";
+import { format } from "date-fns";
 
 import { chatWithPratham, type ChatWithPrathamInput } from "@/ai/flows/talk-with-pratham";
 import { Button } from "@/components/ui/button";
@@ -29,6 +31,7 @@ interface TalkWithPrathamProps {
 interface Message {
   text: string;
   sender: "user" | "pratham";
+  timestamp: string;
 }
 
 export default function TalkWithPratham({ content }: TalkWithPrathamProps) {
@@ -52,18 +55,18 @@ export default function TalkWithPratham({ content }: TalkWithPrathamProps) {
 
   async function onSubmit(values: z.infer<typeof formSchema>) {
     setIsLoading(true);
-    const userMessage: Message = { text: values.message, sender: "user" };
+    const userMessage: Message = { text: values.message, sender: "user", timestamp: new Date().toISOString() };
     setMessages((prev) => [...prev, userMessage]);
     form.reset();
 
     try {
       const input: ChatWithPrathamInput = { message: values.message };
       const result = await chatWithPratham(input);
-      const prathamMessage: Message = { text: result.response, sender: "pratham" };
+      const prathamMessage: Message = { text: result.response, sender: "pratham", timestamp: new Date().toISOString() };
       setMessages((prev) => [...prev, prathamMessage]);
     } catch (error) {
       console.error("Failed to get response from Pratham:", error);
-      const errorMessage: Message = { text: "My brain just short-circuited. Ask me something easier, like what's 1+1.", sender: "pratham" };
+      const errorMessage: Message = { text: "My brain just short-circuited. Ask me something easier, like what's 1+1.", sender: "pratham", timestamp: new Date().toISOString() };
       setMessages((prev) => [...prev, errorMessage]);
     } finally {
       setIsLoading(false);
@@ -85,28 +88,33 @@ export default function TalkWithPratham({ content }: TalkWithPrathamProps) {
           <div className="rounded-lg border bg-background p-4">
             <div ref={chatContainerRef} className="h-80 overflow-y-auto space-y-4 pr-4">
               {messages.map((msg, index) => (
-                <div key={index} className={cn("flex items-start gap-3", msg.sender === 'user' ? 'justify-end' : '')}>
-                  {msg.sender === 'pratham' && (
-                    <Avatar>
-                      <AvatarImage data-ai-hint="person" src="/pratham-hero.jpg.png" />
-                      <AvatarFallback>P</AvatarFallback>
-                    </Avatar>
-                  )}
-                  <div className={cn("max-w-[75%] rounded-lg p-3 text-sm", msg.sender === 'user' ? 'bg-primary text-primary-foreground' : 'bg-muted')}>
-                    <p>{msg.text}</p>
+                <div key={index} className={cn("flex flex-col", msg.sender === 'user' ? 'items-end' : 'items-start')}>
+                  <div className={cn("flex items-start gap-3", msg.sender === 'user' ? 'justify-end' : '')}>
+                    {msg.sender === 'pratham' && (
+                      <Avatar>
+                        <AvatarImage data-ai-hint="person" src="/pratham4.jpg" />
+                        <AvatarFallback>P</AvatarFallback>
+                      </Avatar>
+                    )}
+                    <div className={cn("max-w-[75%] rounded-lg p-3 text-sm", msg.sender === 'user' ? 'bg-primary text-primary-foreground' : 'bg-muted')}>
+                      <p>{msg.text}</p>
+                    </div>
+                     {msg.sender === 'user' && (
+                      <Avatar>
+                        <AvatarImage data-ai-hint="person" src="/pratham2.png" />
+                        <AvatarFallback>U</AvatarFallback>
+                      </Avatar>
+                    )}
                   </div>
-                   {msg.sender === 'user' && (
-                    <Avatar>
-                      <AvatarImage data-ai-hint="person" src="/pratham2.png" />
-                      <AvatarFallback>U</AvatarFallback>
-                    </Avatar>
-                  )}
+                  <span className={cn("mt-1 text-xs text-muted-foreground", msg.sender === 'user' ? 'mr-12' : 'ml-12' )}>
+                    {format(new Date(msg.timestamp), "h:mm a")}
+                  </span>
                 </div>
               ))}
               {isLoading && (
                  <div className="flex items-start gap-3">
                     <Avatar>
-                      <AvatarImage data-ai-hint="person" src="/pratham-hero.jpg.png" />
+                      <AvatarImage data-ai-hint="person" src="/pratham4.jpg" />
                       <AvatarFallback>P</AvatarFallback>
                     </Avatar>
                     <div className="bg-muted rounded-lg p-3 flex items-center">
