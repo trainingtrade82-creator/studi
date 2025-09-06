@@ -36,9 +36,9 @@ export const standardContent: Content = {
   testimonials: {
     title: "Testimonials",
     items: [
-      { author: "Childhood Friend", role: "Official Hype Man", text: "He's the sweetest... probably because he's 90% sugar from all the candy he eats instead of real food.", avatar: "/avatars/mom.png" },
-      { author: "Grandma", role: "No. 1 Fan", text: "Such a handsome and kind boy. He always remembers to call... when he needs something.", avatar: "/avatars/teacher.png" },
-      { author: "The Barista", role: "Caffeine Supplier", text: "He has so much potential! And he orders the most complicated drinks, so he's definitely... creative.", avatar: "/avatars/friend.png" },
+      { author: "Mom", role: "Chief Encouragement Officer", text: "He has a great personality. No, really. Someone will appreciate it eventually. Maybe.", avatar: "/avatars/mom.png" },
+      { author: "Former Teacher", role: "Early Talent Scout", text: "I once said every student has potential. I now add a disclaimer.", avatar: "/avatars/teacher.png" },
+      { author: "A 'Friend'", role: "Honesty Inspector", text: "I'm not saying he's lazy, but his spirit animal is a rock.", avatar: "/avatars/friend.png" },
     ],
   },
   roastGenerator: {
@@ -95,9 +95,9 @@ export const spicyContent: Content = {
   testimonials: {
     title: "Questionable Testimonials",
     items: [
-      { author: "My Therapist", role: "Professional Listener", text: "He's a textbook case of 'he's got a great personality.' We're making... progress.", avatar: "/avatars/ex.png" },
-      { author: "His Dating Profile", role: "Professional Liar", text: "'6ft tall and loves long walks on the beach.' He's 5'8\" and the only walking he does is to the fridge.", avatar: "/avatars/duck.png" },
-      { author: "His Self-Control", role: "On Vacation", text: "I don't know him. I've never seen that man in my life. Please stop calling me.", avatar: "/avatars/recruiter.png" },
+      { author: "His Ex", role: "Survivor", text: "He said he'd change. The only thing he changed was the WiFi password.", avatar: "/avatars/ex.png" },
+      { author: "A Rubber Duck", role: "Debugging Partner", text: "He explains his problems to me. I've never been more confident in my own silence.", avatar: "/avatars/duck.png" },
+      { author: "Job Recruiter", role: "Talent... Seeker?", text: "His resume is creative, I'll give him that. It's a masterclass in fiction.", avatar: "/avatars/recruiter.png" },
     ],
   },
   roastGenerator: {
