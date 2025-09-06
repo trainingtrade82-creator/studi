@@ -40,7 +40,7 @@ export default function Hero({ content }: HeroProps) {
           style={{ animationDelay: '0.4s' }}
         >
           <Image
-            src="https://picsum.photos/seed/pratham-hero/400/400"
+            src="/images/pratham-hero.jpg"
             alt="A picture of Pratham"
             width={400}
             height={400}
