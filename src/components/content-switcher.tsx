@@ -22,7 +22,7 @@ export default function ContentSwitcher({ isSpicy, onToggle }: ContentSwitcherPr
         aria-label="Toggle spicy content"
       />
       <Label htmlFor="spicy-mode" className="flex items-center gap-1 text-sm font-semibold text-primary">
-        Spicy <FlameIcon className="w-4 h-4" />
+        Spicy 
       </Label>
     </div>
   );
