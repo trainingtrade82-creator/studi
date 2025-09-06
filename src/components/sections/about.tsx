@@ -35,7 +35,7 @@ export default function About({ aboutContent, skillsContent }: AboutProps) {
             <h2 className="mt-2 font-headline text-3xl font-bold tracking-tighter sm:text-4xl">
               A Master of None
             </h2>
-            <ul className="list-disc list-inside space-y-2 text-muted-foreground md:text-lg/relaxed text-left max-w-2xl mx-auto">
+            <ul className="list-disc list-inside space-y-2 text-muted-foreground md:text-lg/relaxed text-left max-w-2xl">
               <li>{aboutContent.p1}</li>
               <li>{aboutContent.p2}</li>
               <li>{aboutContent.p3}</li>
@@ -58,16 +58,6 @@ export default function About({ aboutContent, skillsContent }: AboutProps) {
             className="rounded-lg shadow-2xl"
             data-ai-hint="person"
           />
-        </div>
-
-        <div
-          className={cn(
-            "w-full opacity-0",
-            isVisible ? "animate-fade-in-up" : ""
-          )}
-          style={{ animationDelay: "0.4s" }}
-        >
-          <SkillsChart data={skillsContent} />
         </div>
       </div>
     </section>
