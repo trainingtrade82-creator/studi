@@ -19,11 +19,12 @@ export default function Hero({ content }: HeroProps) {
   return (
     <section ref={ref} className="relative w-full">
       <Image
-        src="https://picsum.photos/seed/person-hero/1920/1080"
+        src="https://i.imgur.com/gCeE0ep.jpg"
         alt="A picture of Pratham"
         fill
         className="object-cover"
         data-ai-hint="person"
+        priority
       />
       <div className="absolute inset-0 bg-black/50" />
       <div className="relative container mx-auto flex min-h-[calc(100vh-57px)] items-center justify-center text-center md:justify-start md:text-left">
