@@ -31,7 +31,7 @@ export default function Testimonials({ content }: TestimonialsProps) {
             My fan club is small but very, very honest.
           </p>
         </div>
-        <div className="mx-auto mt-12 grid gap-8 md:grid-cols-1 lg:grid-cols-3">
+        <div className="mx-auto mt-12 grid max-w-sm gap-8 md:max-w-none md:grid-cols-1 lg:grid-cols-3">
           {content.items.map((item, index) => (
             <div
               key={index}
@@ -39,8 +39,8 @@ export default function Testimonials({ content }: TestimonialsProps) {
               style={{ animationDelay: `${0.2 * (index + 1)}s` }}
             >
               <Card className="h-full bg-card">
-                <CardContent className="flex flex-col items-center justify-center p-6 text-center">
-                  <p className="text-lg italic text-foreground">&ldquo;{item.text}&rdquo;</p>
+                <CardContent className="flex h-full flex-col items-center justify-center p-6 text-center">
+                  <p className="flex-1 text-lg italic text-foreground">&ldquo;{item.text}&rdquo;</p>
                   <div className="mt-6 flex items-center gap-4">
                     <Avatar>
                       <AvatarImage data-ai-hint="person" src={item.avatar} alt={item.author} />

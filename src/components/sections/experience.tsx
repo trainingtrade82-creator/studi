@@ -27,20 +27,20 @@ export default function Experience({ content }: ExperienceProps) {
             A journey of a thousand miles begins with a single step... usually in the wrong direction.
           </p>
         </div>
-        <div className={cn("relative mt-12 pl-6 md:pl-0", isVisible ? "animate-fade-in-up" : "")} style={{ animationDelay: '0.2s' }}>
-          <div className="absolute left-6 top-0 h-full w-0.5 -translate-x-1/2 bg-border md:left-1/2"></div>
-          {content.items.map((item, index) => (
-            <div key={index} className="flex items-center w-full my-6 md:my-0">
-              <div className="md:w-1/2 md:[&_>_div]:max-w-md md:pr-8 md:text-right w-full">
-                <div className={`p-4 bg-background rounded-lg shadow-md border transform transition-transform duration-300 hover:scale-105 ${index % 2 === 0 ? 'md:ml-auto' : 'md:mr-auto md:text-left md:pl-16'}`}>
+        <div className={cn("relative mt-12", isVisible ? "animate-fade-in-up" : "opacity-0")} style={{ animationDelay: '0.2s' }}>
+          <div className="absolute left-4 top-0 h-full w-0.5 -translate-x-1/2 bg-border md:left-1/2"></div>
+          <div className="space-y-8">
+            {content.items.map((item, index) => (
+              <div key={index} className="relative flex items-center md:w-1/2 md:odd:self-end md:odd:pl-8 md:even:self-start md:even:pr-8 md:even:text-right">
+                <div className="absolute left-4 top-1/2 h-4 w-4 -translate-x-1/2 -translate-y-1/2 rounded-full border-4 border-background bg-primary md:left-auto md:right-0 md:odd:left-0 md:odd:right-auto md:odd:-translate-x-1/2 md:even:-translate-x-1/2"></div>
+                <div className="w-full rounded-lg border bg-background p-4 shadow-md transition-transform duration-300 hover:scale-105 ml-10 md:ml-0">
                   <p className="text-sm text-muted-foreground">{item.year}</p>
                   <h3 className="font-headline text-lg font-bold text-primary">{item.title}</h3>
                   <p className="text-sm">{item.company}</p>
                 </div>
               </div>
-              <div className="absolute left-6 -translate-x-1/2 w-4 h-4 bg-primary rounded-full border-4 border-background md:left-1/2"></div>
-            </div>
-          ))}
+            ))}
+          </div>
         </div>
       </div>
     </section>
