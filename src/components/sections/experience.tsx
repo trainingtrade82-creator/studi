@@ -39,22 +39,28 @@ export default function Experience({ content }: ExperienceProps) {
           </div>
         </div>
         <div className={cn("relative mt-12", isVisible ? "animate-fade-in-up" : "opacity-0")} style={{ animationDelay: '0.2s' }}>
-          <div className="absolute left-1/2 top-0 h-full w-0.5 -translate-x-1/2 bg-border"></div>
-          <div className="space-y-8">
+          {/* Vertical line */}
+          <div className="absolute left-1/2 top-0 h-full w-0.5 -translate-x-1/2 bg-border hidden md:block"></div>
+          
+          <div className="space-y-8 md:space-y-0">
             {content.items.map((item, index) => (
-              <div key={index} className={cn(
-                  "relative flex items-center",
-                  index % 2 === 0 ? "md:justify-start" : "md:justify-end"
+              <div key={index} className="relative">
+                {/* Timeline Dot for desktop */}
+                <div className="hidden md:block absolute top-1/2 -translate-y-1/2 left-1/2 -translate-x-1/2 w-4 h-4 rounded-full bg-primary border-4 border-background"></div>
+                
+                <div className={cn(
+                  "flex items-center md:w-1/2",
+                  index % 2 === 0 ? "md:ml-auto md:pl-8 md:justify-start" : "md:pr-8 md:justify-end"
                 )}>
-                <div className="md:w-1/2">
+                   {/* Vertical line for mobile */}
+                  <div className="md:hidden absolute left-0 top-0 h-full w-0.5 translate-x-3 bg-border"></div>
+                  {/* Timeline Dot for mobile */}
+                  <div className="md:hidden absolute top-1/2 -translate-y-1/2 left-3 -translate-x-1/2 w-4 h-4 rounded-full bg-primary border-4 border-background"></div>
+
                   <div className={cn(
-                    "rounded-lg border bg-background p-4 shadow-md transition-transform duration-300 hover:scale-105",
-                    index % 2 === 0 ? "md:mr-8 md:text-right" : "md:ml-8"
+                    "rounded-lg border bg-background p-4 shadow-md transition-transform duration-300 hover:scale-105 w-full ml-10 md:ml-0",
+                    index % 2 === 0 ? "md:text-left" : "md:text-right"
                   )}>
-                    <div className={cn(
-                      "absolute top-1/2 h-4 w-4 -translate-y-1/2 rounded-full border-4 border-background bg-primary",
-                      index % 2 === 0 ? "right-[-0.5rem] md:left-auto md:right-[-2.5rem]" : "left-[-0.5rem] md:left-[-2.5rem]"
-                    )}></div>
                     <p className="text-sm text-muted-foreground">{item.year}</p>
                     <h3 className="font-headline text-lg font-bold text-primary">{item.title}</h3>
                     <p className="text-sm">{item.company}</p>
