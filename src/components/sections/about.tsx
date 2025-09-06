@@ -25,6 +25,19 @@ export default function About({ content, skills }: AboutProps) {
   return (
     <section ref={ref} id="about" className="w-full bg-card py-12 md:py-24 lg:py-32">
       <div className="container mx-auto grid items-center gap-12 px-4 md:px-6 lg:grid-cols-2 lg:gap-20">
+        <div
+          className={cn("opacity-0", isVisible ? "animate-fade-in-up" : "")}
+          style={{ animationDelay: '0.2s' }}
+        >
+          <Image
+            src="/pratham2.png"
+            alt="A picture of Pratham"
+            width={600}
+            height={600}
+            className="rounded-lg shadow-2xl mx-auto"
+            data-ai-hint="person"
+          />
+        </div>
         <div className={cn("flex flex-col space-y-4", isVisible ? "animate-fade-in-up" : "opacity-0")}>
           <div>
             <div className="inline-block rounded-lg bg-muted px-3 py-1 text-sm">About Me</div>
@@ -45,19 +58,6 @@ export default function About({ content, skills }: AboutProps) {
              <div className="inline-block rounded-lg bg-muted px-3 py-1 text-sm">My Useless Skills</div>
              <SkillsChart data={skills} />
           </div>
-        </div>
-        <div
-          className={cn("opacity-0", isVisible ? "animate-fade-in-up" : "")}
-          style={{ animationDelay: '0.2s' }}
-        >
-          <Image
-            src="/pratham2.png"
-            alt="A picture of Pratham"
-            width={600}
-            height={600}
-            className="rounded-lg shadow-2xl mx-auto"
-            data-ai-hint="person"
-          />
         </div>
       </div>
     </section>
