@@ -27,7 +27,7 @@ export default function Hero({ content }: HeroProps) {
         priority
       />
       <div className="absolute inset-0 bg-black/50" />
-      <div className="relative container mx-auto flex min-h-[calc(100vh-57px)] items-center justify-center text-center md:justify-start md:text-left">
+      <div className="relative container mx-auto flex min-h-[calc(100vh-57px)] items-center justify-center text-center">
         <div className={cn("space-y-4 md:w-2/3 lg:w-1/2", isVisible ? "animate-fade-in-up" : "opacity-0")}>
           <h1 className="font-headline text-4xl font-bold tracking-tighter text-white sm:text-5xl md:text-6xl lg:text-7xl">
             {content.title}
