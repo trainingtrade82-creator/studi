@@ -3,24 +3,33 @@
 import Image from "next/image";
 import { useScrollAnimation } from "@/hooks/use-scroll-animation";
 import { cn } from "@/lib/utils";
+import SkillsChart from "@/components/skills-chart";
 
 interface AboutProps {
-  content: {
+  aboutContent: {
     p1: string;
     p2: string;
     p3: string;
   };
+  skillsContent: {
+    name: string;
+    value: number;
+    fill: string;
+  }[];
 }
 
-export default function About({ content }: AboutProps) {
+export default function About({ aboutContent, skillsContent }: AboutProps) {
   const { ref, isVisible } = useScrollAnimation();
 
   return (
     <section ref={ref} id="about" className="w-full bg-card py-12 md:py-24 lg:py-32">
       <div className="container mx-auto grid items-center gap-12 px-4 md:grid-cols-2 md:px-6 lg:gap-20">
         <div
-          className={cn("flex justify-center opacity-0", isVisible ? "animate-fade-in-up" : "")}
-          style={{ animationDelay: '0.2s' }}
+          className={cn(
+            "flex justify-center opacity-0",
+            isVisible ? "animate-fade-in-up" : ""
+          )}
+          style={{ animationDelay: "0.2s" }}
         >
           <Image
             src="/pratham2.png"
@@ -38,14 +47,17 @@ export default function About({ content }: AboutProps) {
               A Master of None
             </h2>
             <p className="text-muted-foreground md:text-lg/relaxed">
-              {content.p1}
+              {aboutContent.p1}
             </p>
             <p className="text-muted-foreground md:text-lg/relaxed">
-              {content.p2}
+              {aboutContent.p2}
             </p>
             <p className="text-muted-foreground md:text-lg/relaxed">
-              {content.p3}
+              {aboutContent.p3}
             </p>
+          </div>
+          <div className="w-full">
+             <SkillsChart data={skillsContent} />
           </div>
         </div>
       </div>
