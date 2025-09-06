@@ -1,7 +1,6 @@
 "use client";
 
-import SkillsChart from "@/components/skills-chart";
-import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
+import Image from "next/image";
 import { useScrollAnimation } from "@/hooks/use-scroll-animation";
 import { cn } from "@/lib/utils";
 
@@ -18,7 +17,7 @@ interface AboutProps {
   }[];
 }
 
-export default function About({ content, skills }: AboutProps) {
+export default function About({ content }: AboutProps) {
   const { ref, isVisible } = useScrollAnimation();
 
   return (
@@ -43,14 +42,14 @@ export default function About({ content, skills }: AboutProps) {
           className={cn("opacity-0", isVisible ? "animate-fade-in-up" : "")}
           style={{ animationDelay: '0.2s' }}
         >
-          <Card>
-            <CardHeader>
-              <CardTitle>Skills (Funny Percentages)</CardTitle>
-            </CardHeader>
-            <CardContent>
-              <SkillsChart data={skills} />
-            </CardContent>
-          </Card>
+          <Image
+            src="/pratham2.png"
+            alt="A picture of Pratham"
+            width={600}
+            height={600}
+            className="rounded-lg shadow-2xl mx-auto"
+            data-ai-hint="person"
+          />
         </div>
       </div>
     </section>
