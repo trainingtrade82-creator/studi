@@ -88,7 +88,7 @@ export default function TalkWithPratham({ content }: TalkWithPrathamProps) {
                 <div key={index} className={cn("flex items-start gap-3", msg.sender === 'user' ? 'justify-end' : '')}>
                   {msg.sender === 'pratham' && (
                     <Avatar>
-                      <AvatarImage data-ai-hint="person" src="https://i.imgur.com/gCeE0ep.jpg" />
+                      <AvatarImage data-ai-hint="person" src="https://picsum.photos/seed/pratham-avatar/40/40" />
                       <AvatarFallback>P</AvatarFallback>
                     </Avatar>
                   )}
@@ -106,7 +106,7 @@ export default function TalkWithPratham({ content }: TalkWithPrathamProps) {
               {isLoading && (
                  <div className="flex items-start gap-3">
                     <Avatar>
-                      <AvatarImage data-ai-hint="person" src="https://i.imgur.com/gCeE0ep.jpg" />
+                      <AvatarImage data-ai-hint="person" src="https://picsum.photos/seed/pratham-avatar/40/40" />
                       <AvatarFallback>P</AvatarFallback>
                     </Avatar>
                     <div className="bg-muted rounded-lg p-3 flex items-center">
