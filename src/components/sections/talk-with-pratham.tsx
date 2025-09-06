@@ -35,13 +35,7 @@ interface Message {
 }
 
 export default function TalkWithPratham({ content }: TalkWithPrathamProps) {
-  const [messages, setMessages] = useState<Message[]>([
-    {
-      text: content.subtitle,
-      sender: "pratham",
-      timestamp: new Date().toISOString(),
-    },
-  ]);
+  const [messages, setMessages] = useState<Message[]>([]);
   const [isLoading, setIsLoading] = useState(false);
   const { ref, isVisible } = useScrollAnimation();
   const chatContainerRef = useRef<HTMLDivElement>(null);
@@ -52,6 +46,16 @@ export default function TalkWithPratham({ content }: TalkWithPrathamProps) {
       message: "",
     },
   });
+
+  useEffect(() => {
+    setMessages([
+      {
+        text: content.subtitle,
+        sender: "pratham",
+        timestamp: new Date().toISOString(),
+      },
+    ]);
+  }, [content.subtitle]);
 
   useEffect(() => {
     if (chatContainerRef.current) {
