@@ -30,7 +30,7 @@ export default function SkillsChart({ data }: SkillsChartProps) {
 
   if (isMobile) {
     return (
-      <ChartContainer config={chartConfig} className="h-[400px] w-full">
+      <ChartContainer config={chartConfig} className="h-[250px] w-full">
         <ResponsiveContainer>
           <BarChart
             data={data}
@@ -44,7 +44,7 @@ export default function SkillsChart({ data }: SkillsChartProps) {
               tickLine={false}
               axisLine={false}
               tick={{ fill: "hsl(var(--foreground))", fontSize: 12 }}
-              width={120}
+              width={130}
             />
             <Tooltip
               cursor={{ fill: 'hsl(var(--muted))' }}
