@@ -23,12 +23,11 @@ export default function Hero({ content }: HeroProps) {
         alt="A picture of Pratham"
         fill
         className="object-cover object-top"
-        data-ai-hint="person"
         priority
       />
       <div className="absolute inset-0 bg-black/60" />
-      <div className="relative flex min-h-[calc(100vh-57px)] items-center justify-center px-4 text-center">
-        <div className={cn("space-y-4 text-white/90", isVisible ? "animate-fade-in-up" : "opacity-0")}>
+      <div className="relative mx-auto flex min-h-[calc(100vh-57px)] w-full max-w-7xl items-end justify-center px-4 pb-20 text-center md:items-center md:pb-0">
+        <div className={cn("space-y-4 text-white/80", isVisible ? "animate-fade-in-up" : "opacity-0")}>
           <h1 className="font-headline text-4xl font-bold tracking-tighter sm:text-5xl md:text-6xl lg:text-7xl">
             {content.title}
           </h1>
