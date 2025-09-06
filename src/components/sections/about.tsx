@@ -23,7 +23,7 @@ export default function About({ aboutContent, skillsContent }: AboutProps) {
 
   return (
     <section ref={ref} id="about" className="w-full bg-card py-12 md:py-24 lg:py-32">
-      <div className="container mx-auto grid items-center gap-12 px-4 md:grid-cols-2 md:px-6 lg:gap-20">
+      <div className="container mx-auto grid items-center gap-12 px-4 md:px-6 lg:grid-cols-2 lg:gap-20">
         <div
           className={cn(
             "flex justify-center opacity-0",
@@ -40,7 +40,12 @@ export default function About({ aboutContent, skillsContent }: AboutProps) {
             data-ai-hint="person"
           />
         </div>
-        <div className={cn("flex flex-col space-y-8", isVisible ? "animate-fade-in-up" : "opacity-0")}>
+        <div
+          className={cn(
+            "flex flex-col space-y-8 opacity-0",
+            isVisible ? "animate-fade-in-up" : ""
+          )}
+        >
           <div className="space-y-2">
             <div className="inline-block rounded-lg bg-muted px-3 py-1 text-sm">About Me</div>
             <h2 className="mt-2 font-headline text-3xl font-bold tracking-tighter sm:text-4xl">
@@ -57,7 +62,7 @@ export default function About({ aboutContent, skillsContent }: AboutProps) {
             </p>
           </div>
           <div className="w-full">
-             <SkillsChart data={skillsContent} />
+            <SkillsChart data={skillsContent} />
           </div>
         </div>
       </div>

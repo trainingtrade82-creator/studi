@@ -1,7 +1,8 @@
 "use client";
 
-import { Bar, BarChart, ResponsiveContainer, XAxis, YAxis, Tooltip } from "recharts";
+import { Bar, BarChart, ResponsiveContainer, XAxis, YAxis, Tooltip, Legend } from "recharts";
 import { ChartContainer, ChartTooltipContent } from "@/components/ui/chart";
+import { useIsMobile } from "@/hooks/use-mobile";
 
 interface SkillsChartProps {
   data: {
@@ -12,24 +13,69 @@ interface SkillsChartProps {
 }
 
 export default function SkillsChart({ data }: SkillsChartProps) {
+  const isMobile = useIsMobile();
+  const chartConfig = {
+    value: {
+      label: "Value",
+    },
+  };
+
+  data.forEach(item => {
+    chartConfig[item.name] = {
+      label: item.name,
+      color: item.fill,
+    };
+  });
+
+
+  if (isMobile) {
+    return (
+      <ChartContainer config={chartConfig} className="h-[400px] w-full">
+        <ResponsiveContainer>
+          <BarChart
+            data={data}
+            layout="vertical"
+            margin={{ left: 10, right: 10, top: 10, bottom: 10 }}
+          >
+            <XAxis type="number" hide />
+            <YAxis
+              dataKey="name"
+              type="category"
+              tickLine={false}
+              axisLine={false}
+              tick={{ fill: "hsl(var(--foreground))", fontSize: 12 }}
+              width={120}
+            />
+            <Tooltip
+              cursor={{ fill: 'hsl(var(--muted))' }}
+              content={<ChartTooltipContent
+                formatter={(value) => `${value}%`}
+                indicator="dot"
+                labelClassName="font-bold"
+              />}
+            />
+            <Bar dataKey="value" radius={[5, 5, 5, 5]} />
+          </BarChart>
+        </ResponsiveContainer>
+      </ChartContainer>
+    );
+  }
+
   return (
-    <ChartContainer config={{}} className="h-[250px] w-full">
+    <ChartContainer config={chartConfig} className="h-[250px] w-full">
       <ResponsiveContainer>
         <BarChart
           data={data}
-          layout="vertical"
           margin={{ left: 10, right: 10, top: 10, bottom: 10 }}
         >
-          <XAxis type="number" hide />
-          <YAxis
+          <XAxis
             dataKey="name"
-            type="category"
             tickLine={false}
             axisLine={false}
-            tick={{ fill: "hsl(var(--foreground))", fontSize: 14 }}
-            width={180}
+            tick={{ fill: "hsl(var(--foreground))", fontSize: 12 }}
           />
-           <Tooltip
+          <YAxis hide />
+          <Tooltip
             cursor={{ fill: 'hsl(var(--muted))' }}
             content={<ChartTooltipContent
               formatter={(value) => `${value}%`}
@@ -37,7 +83,8 @@ export default function SkillsChart({ data }: SkillsChartProps) {
               labelClassName="font-bold"
             />}
           />
-          <Bar dataKey="value" radius={[5, 5, 5, 5]} />
+          <Legend content={() => null} />
+          <Bar dataKey="value" radius={[5, 5, 0, 0]} />
         </BarChart>
       </ResponsiveContainer>
     </ChartContainer>
