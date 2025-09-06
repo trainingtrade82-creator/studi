@@ -26,7 +26,7 @@ export default function Home() {
       <Header isSpicy={isSpicy} onToggle={handleToggleSpicy} />
       <main className="flex-1">
         <Hero content={content.hero} />
-        <About aboutContent={content.about} />
+        <About aboutContent={content.about} skillsContent={content.skills} />
         <Achievements content={content.achievements} />
         <Experience content={content.experience} />
         <Testimonials content={content.testimonials} />

@@ -3,6 +3,7 @@
 import Image from "next/image";
 import { useScrollAnimation } from "@/hooks/use-scroll-animation";
 import { cn } from "@/lib/utils";
+import SkillsChart from "../skills-chart";
 
 interface AboutProps {
   aboutContent: {
@@ -10,9 +11,14 @@ interface AboutProps {
     p2: string;
     p3: string;
   };
+  skillsContent: {
+    name: string;
+    value: number;
+    fill: string;
+  }[];
 }
 
-export default function About({ aboutContent }: AboutProps) {
+export default function About({ aboutContent, skillsContent }: AboutProps) {
   const { ref, isVisible } = useScrollAnimation();
 
   return (
@@ -54,6 +60,9 @@ export default function About({ aboutContent }: AboutProps) {
             <p className="text-muted-foreground md:text-lg/relaxed">
               {aboutContent.p3}
             </p>
+          </div>
+          <div className="w-full">
+            <SkillsChart data={skillsContent} />
           </div>
         </div>
       </div>

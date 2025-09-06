@@ -11,6 +11,12 @@ export const standardContent: Content = {
     p2: "Single since birth, loyal only to my own questionable logic.",
     p3: "Special talent: turning 5-minute tasks into 5-day stress-fests.",
   },
+  skills: [
+    { name: "Procrastination", value: 200, fill: "hsl(var(--chart-1))" },
+    { name: "Passing Exams", value: 150, fill: "hsl(var(--chart-2))" },
+    { name: "Remembering Deadlines", value: 0, fill: "hsl(var(--chart-3))" },
+    { name: "Searching 'exam hacks'", value: 120, fill: "hsl(var(--chart-4))" },
+  ],
   achievements: {
     title: "Achievements",
     items: [
@@ -63,6 +69,12 @@ export const spicyContent: Content = {
     p2: "My follower count is longer than my list of accomplishments.",
     p3: "Looking for a partner who can handle my indecisiveness.",
   },
+  skills: [
+    { name: "Ignoring Problems", value: 110, fill: "hsl(var(--chart-1))" },
+    { name: "Forgetting to Reply", value: 90, fill: "hsl(var(--chart-2))" },
+    { name: "Surviving on 3 Hours of Sleep", value: 150, fill: "hsl(var(--chart-3))" },
+    { name: "Finding 'The One' (Remote)", value: 100, fill: "hsl(var(--chart-4))" },
+  ],
   achievements: {
     title: "Spicy Achievements",
     items: [
