@@ -26,12 +26,18 @@ export default function Hero({ content }: HeroProps) {
         priority
       />
       <div className="absolute inset-0 bg-black/60" />
-      <div className="relative mx-auto flex min-h-[calc(100vh-57px)] w-full max-w-7xl items-end justify-center px-4 pb-20 text-center md:items-center md:pb-0">
-        <div className={cn("space-y-4 text-white/80", isVisible ? "animate-fade-in-up" : "opacity-0")}>
-          <h1 className="font-headline text-4xl font-bold tracking-tighter sm:text-5xl md:text-6xl lg:text-7xl">
+      <div className="relative mx-auto flex min-h-[calc(100vh-57px)] w-full items-center justify-center px-4 text-center">
+        <div className={cn("space-y-4", isVisible ? "animate-fade-in-up" : "opacity-0")}>
+          <h1
+            className="font-headline text-4xl font-bold tracking-tighter text-white/90 sm:text-5xl md:text-6xl lg:text-7xl"
+            style={{ textShadow: '0 0 10px rgba(0,0,0,0.7), 0 0 20px rgba(0,0,0,0.5)' }}
+          >
             {content.title}
           </h1>
-          <p className="mx-auto max-w-[700px] text-lg text-slate-200/90 md:text-xl">
+          <p
+            className="mx-auto max-w-[700px] text-lg text-slate-200/80 md:text-xl"
+            style={{ textShadow: '0 0 8px rgba(0,0,0,0.8)' }}
+          >
             {content.subtitle}
           </p>
           <div
