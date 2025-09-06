@@ -1,6 +1,6 @@
 "use client";
 
-import { Bar, BarChart, ResponsiveContainer, XAxis, YAxis, Tooltip, Legend } from "recharts";
+import { Bar, BarChart, ResponsiveContainer, XAxis, YAxis, Tooltip } from "recharts";
 import { ChartContainer, ChartTooltipContent } from "@/components/ui/chart";
 import { useIsMobile } from "@/hooks/use-mobile";
 
@@ -18,19 +18,18 @@ export default function SkillsChart({ data }: SkillsChartProps) {
     value: {
       label: "Value",
     },
+    ...data.reduce((acc, item) => {
+      acc[item.name] = {
+        label: item.name,
+        color: item.fill,
+      };
+      return acc;
+    }, {}),
   };
-
-  data.forEach(item => {
-    chartConfig[item.name] = {
-      label: item.name,
-      color: item.fill,
-    };
-  });
-
 
   if (isMobile) {
     return (
-      <ChartContainer config={chartConfig} className="h-[250px] w-full">
+      <ChartContainer config={chartConfig} className="h-[200px] w-full">
         <ResponsiveContainer>
           <BarChart
             data={data}
@@ -44,7 +43,8 @@ export default function SkillsChart({ data }: SkillsChartProps) {
               tickLine={false}
               axisLine={false}
               tick={{ fill: "hsl(var(--foreground))", fontSize: 12 }}
-              width={130}
+              width={140}
+              interval={0}
             />
             <Tooltip
               cursor={{ fill: 'hsl(var(--muted))' }}
@@ -54,7 +54,7 @@ export default function SkillsChart({ data }: SkillsChartProps) {
                 labelClassName="font-bold"
               />}
             />
-            <Bar dataKey="value" radius={[5, 5, 5, 5]} />
+            <Bar dataKey="value" radius={[5, 5, 5, 5]} barSize={20} />
           </BarChart>
         </ResponsiveContainer>
       </ChartContainer>
@@ -73,6 +73,7 @@ export default function SkillsChart({ data }: SkillsChartProps) {
             tickLine={false}
             axisLine={false}
             tick={{ fill: "hsl(var(--foreground))", fontSize: 12 }}
+            interval={0}
           />
           <YAxis hide />
           <Tooltip
@@ -83,7 +84,6 @@ export default function SkillsChart({ data }: SkillsChartProps) {
               labelClassName="font-bold"
             />}
           />
-          <Legend content={() => null} />
           <Bar dataKey="value" radius={[5, 5, 0, 0]} />
         </BarChart>
       </ResponsiveContainer>
