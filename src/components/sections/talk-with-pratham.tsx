@@ -112,7 +112,7 @@ export default function TalkWithPratham({ content }: TalkWithPrathamProps) {
                     </div>
                      {msg.sender === 'user' && (
                       <Avatar>
-                        <AvatarImage data-ai-hint="person" src="/pratham3.png" />
+                        <AvatarImage data-ai-hint="person" src="https://picsum.photos/seed/user_avatar/128/128" />
                         <AvatarFallback>U</AvatarFallback>
                       </Avatar>
                     )}
