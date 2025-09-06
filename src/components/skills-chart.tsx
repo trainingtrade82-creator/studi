@@ -1,7 +1,7 @@
 
 "use client";
 
-import { PieChart, Pie, Cell, Legend, ResponsiveContainer, Tooltip } from "recharts";
+import { PieChart, Pie, Cell, ResponsiveContainer } from "recharts";
 import { useIsMobile } from "@/hooks/use-mobile";
 
 interface SkillsChartProps {
@@ -58,14 +58,6 @@ export default function SkillsChart({ data }: SkillsChartProps) {
             <Cell key={`cell-${index}`} fill={entry.fill} className="focus:outline-none" />
           ))}
         </Pie>
-        <Tooltip
-          contentStyle={{
-            background: 'hsl(var(--background))',
-            borderColor: 'hsl(var(--border))',
-            color: 'hsl(var(--foreground))',
-          }}
-          itemStyle={{ color: 'hsl(var(--foreground))' }}
-        />
       </PieChart>
     </ResponsiveContainer>
   );
