@@ -9,7 +9,7 @@ import About from "@/components/sections/about";
 import Achievements from "@/components/sections/achievements";
 import Experience from "@/components/sections/experience";
 import Testimonials from "@/components/sections/testimonials";
-import RoastGenerator from "@/components/sections/roast-generator";
+import TalkWithPratham from "@/components/sections/talk-with-pratham";
 import Contact from "@/components/sections/contact";
 import Footer from "@/components/footer";
 
@@ -30,7 +30,7 @@ export default function Home() {
         <Achievements content={content.achievements} />
         <Experience content={content.experience} />
         <Testimonials content={content.testimonials} />
-        <RoastGenerator content={content.roastGenerator} />
+        <TalkWithPratham content={content.talkWithPratham} />
         <Contact content={content.contact} />
       </main>
       <Footer />

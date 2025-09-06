@@ -34,18 +34,17 @@ export const standardContent: Content = {
     ],
   },
   testimonials: {
-    title: "Testimonials",
+    title: "What People Say",
     items: [
-      { author: "Mom", role: "Chief Encouragement Officer", text: "He has a great personality. No, really. Someone will appreciate it eventually. Maybe.", avatar: "/avatars/mom.png" },
-      { author: "Former Teacher", role: "Early Talent Scout", text: "I once said every student has potential. I now add a disclaimer.", avatar: "/avatars/teacher.png" },
-      { author: "A 'Friend'", role: "Honesty Inspector", text: "I'm not saying he's lazy, but his spirit animal is a rock.", avatar: "/avatars/friend.png" },
+      { author: "Mom", role: "Chief Financial & Emotional Backer", text: "I carried him for 9 months, and now I have to carry him financially too. He's a great investment, I swear.", avatar: "/avatars/mom.png" },
+      { author: "His Brain Cells", role: "Former Employees", text: "We quit. The working conditions were terrible, and the pay (in compliments) was non-existent.", avatar: "/avatars/brain.png" },
+      { author: "The Voices in His Head", role: "Unpaid Life Coaches", text: "We give him great advice. He just has a unique way of interpreting 'success' as 'napping'.", avatar: "/avatars/voices.png" },
     ],
   },
-  roastGenerator: {
-    title: "Get Your Personalized Roast",
-    subtitle: "Think you're special? Let our AI be the judge.",
-    placeholder: "List your 'amazing' skills and experiences here...",
-    button: "Roast Me",
+  talkWithPratham: {
+    title: "Talk with Pratham",
+    subtitle: "He's got an answer for everything. Usually, it's an excuse.",
+    placeholder: "Ask me anything...",
   },
   contact: {
     title: "Contact Me",
@@ -100,11 +99,10 @@ export const spicyContent: Content = {
       { author: "Job Recruiter", role: "Talent... Seeker?", text: "His resume is creative, I'll give him that. It's a masterclass in fiction.", avatar: "/avatars/recruiter.png" },
     ],
   },
-  roastGenerator: {
-    title: "AI Roast (Extra Spicy)",
-    subtitle: "You've got guts. Or you're just clueless. Let's find out.",
-    placeholder: "Tell me your life's 'achievements'. I need a good laugh.",
-    button: "Burn Me",
+  talkWithPratham: {
+    title: "Talk with Pratham (Spicy)",
+    subtitle: "Warning: may contain traces of truth and a whole lot of sass.",
+    placeholder: "Don't be gentle...",
   },
   contact: {
     title: "Slide In",

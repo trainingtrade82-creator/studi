@@ -1,4 +1,4 @@
 import { config } from 'dotenv';
 config();
 
-import '@/ai/flows/generate-personalized-roasts.ts';
+import '@/ai/flows/talk-with-pratham.ts';

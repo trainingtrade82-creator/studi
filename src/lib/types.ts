@@ -35,11 +35,10 @@ export type Content = {
       avatar: string;
     }[];
   };
-  roastGenerator: {
+  talkWithPratham: {
     title: string;
     subtitle: string;
     placeholder: string;
-    button: string;
   };
   contact: {
     title: string;
