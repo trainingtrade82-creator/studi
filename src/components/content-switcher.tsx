@@ -2,6 +2,7 @@
 
 import { Switch } from "@/components/ui/switch";
 import { Label } from "@/components/ui/label";
+import { FlameIcon } from "@/components/icons";
 
 interface ContentSwitcherProps {
   isSpicy: boolean;
@@ -20,6 +21,9 @@ export default function ContentSwitcher({ isSpicy, onToggle }: ContentSwitcherPr
         onCheckedChange={onToggle}
         aria-label="Toggle spicy content"
       />
+      <Label htmlFor="spicy-mode" className="flex items-center gap-1 text-sm font-semibold text-primary">
+        <FlameIcon className="h-4 w-4" />
+      </Label>
     </div>
   );
 }
